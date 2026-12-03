@@ -1,7 +1,7 @@
 /* Lumina — agendamento pelo WhatsApp. Sem dependências. */
 (function () {
   "use strict";
-  var WA = "5562900000000"; // [PH] número fictício da demonstração
+  var WA = "5562992617854"; // WhatsApp oficial da FARLO (decisão do Matheus Fagundes, 03/12/2026)
 
   // Entrada suave das seções (sem JS, tudo aparece normalmente)
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -56,9 +56,8 @@
     var primeiro = null;
     campos.forEach(function (el) { if (!marcar(el, false) && !primeiro) primeiro = el; });
     if (primeiro) { primeiro.focus(); return; }
-    var assunto = trat.value === "Ainda não sei" ? "um tratamento (ainda não sei qual)" : trat.value.toLowerCase();
-    var texto = "Olá! Meu nome é " + nome.value.trim() + ". Quero agendar uma avaliação de " + assunto +
-      ". Prefiro " + ({ "Segunda a sexta": "de segunda a sexta", "Tanto faz": "qualquer dia" }[dia.value] || dia.value.toLowerCase()) + ", no período da " + turno.value.toLowerCase() + ". Pode me ajudar?";
+    var texto = "Oi! Testei o agendamento do site de demonstração da Lumina (tratamento: " + trat.value.toLowerCase() +
+      ", " + dia.value.toLowerCase() + ", " + turno.value.toLowerCase() + ") e quero um site assim pra minha clínica.";
     window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
   });
 })();
