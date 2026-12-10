@@ -261,3 +261,25 @@ h1, h2, h3 { font-weight: 500; }
   .galeria { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .linha { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 }
+
+/* Revisão 10/12: verde da marca 2014 no lugar do café; espaços para imagem */
+:root { --verde: #173F33; --verde-esc: #0F3127; }
+.faixa, .vip, .sec--escuro { background: var(--verde); }
+.btn--escuro { background: var(--verde); }
+.btn--escuro:hover { background: #22574A; }
+.logo__sub span { display: inline-flex; align-items: center; gap: .45em; }
+.logo__sub span::before, .logo__sub span::after { content: ""; width: 14px; height: 1px; background: var(--rose); }
+.logo__sub { letter-spacing: .38em; }
+.prova { margin-top: 1rem; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--rose-esc); font-weight: 500; }
+.ph { display: grid; place-content: center; justify-items: center; gap: .35rem; text-align: center; padding: 1rem; color: var(--rose-esc); background: linear-gradient(160deg, #FBF6EC, var(--nude)); border: 1.5px dashed var(--rose); border-radius: inherit; width: 100%; height: 100%; }
+.ph svg { width: 44px; height: 44px; color: var(--rose); opacity: .9; }
+.ph__tit { font: 600 .72rem/1.2 var(--sans); letter-spacing: .22em; text-transform: uppercase; }
+.ph__sub { font: 500 1.05rem/1.25 var(--serif); color: var(--suave); }
+.ph--hero { aspect-ratio: 4 / 3.4; border-radius: 999px 999px var(--raio) var(--raio); }
+.ph--hero svg { width: 72px; height: 72px; }
+.ph--retrato { aspect-ratio: 4 / 3; border-radius: var(--raio) var(--raio) 999px 999px; }
+.card__ph { border-radius: 0; border-width: 0 1.5px 0 0; min-height: 150px; }
+.dep--ph { padding: 0; background: none; }
+.dep--ph .ph { aspect-ratio: 9 / 12; border-radius: var(--raio); }
+@media (min-width: 700px) { .card__ph { aspect-ratio: 3 / 2; height: auto; border-width: 0 0 1.5px 0; } }
+@media (min-width: 900px) { .ph--hero { aspect-ratio: 4 / 4.4; } .ph--retrato { aspect-ratio: 4 / 4.6; } }
