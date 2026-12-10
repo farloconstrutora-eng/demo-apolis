@@ -15,3 +15,7 @@ Fotos do Unsplash (licença Unsplash: uso livre, comercial inclusive, sem necess
 | `espaco` | Grace Anne Bobadilla | https://unsplash.com/photos/skincare-products-on-hallway-shelves-uaD-0u_DwQw |
 | `equipe-1` | Ike Ellyana | https://unsplash.com/photos/a-woman-in-a-lab-coat-smiles-outdoors-2G73aoMR-Go |
 | `equipe-2` | Bermix Studio | https://unsplash.com/photos/a-woman-in-a-white-lab-coat-pointing-at-something-ODM_VsTM2QQ |
+
+## Demo Apolis (10/12/2026)
+- `res-*`, `capilar-*`, `corporal-ig`, `labios-ig`, `historia-ig`: posts públicos do Instagram @apolisestetica, usados só nesta demonstração para a própria clínica.
+- `equipe-1` (foto da doutora) é ilustrativa (Unsplash).

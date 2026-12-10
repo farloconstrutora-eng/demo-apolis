@@ -1,7 +1,7 @@
-/* Lumina — agendamento pelo WhatsApp. Sem dependências. */
+/* Ápolis (demo FARLO) — agendamento pelo WhatsApp. Sem dependências. */
 (function () {
   "use strict";
-  var WA = "5562992617854"; // WhatsApp oficial da FARLO (decisão do Matheus Fagundes, 03/12/2026)
+  var WA_LINK = "https://wa.me/message/VBEYJDKZ53LWM1"; // link da bio do Instagram da Ápolis (não aceita texto pronto)
 
   // Entrada suave das seções (sem JS, tudo aparece normalmente)
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -56,8 +56,7 @@
     var primeiro = null;
     campos.forEach(function (el) { if (!marcar(el, false) && !primeiro) primeiro = el; });
     if (primeiro) { primeiro.focus(); return; }
-    var texto = "Oi! Testei o agendamento do site de demonstração da Lumina (tratamento: " + trat.value.toLowerCase() +
-      ", " + dia.value.toLowerCase() + ", " + turno.value.toLowerCase() + ") e quero um site assim pra minha clínica.";
-    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
+    // Com o número da clínica, trocar por wa.me/<número>?text=... com tratamento, dia e turno
+    window.open(WA_LINK, "_blank", "noopener");
   });
 })();
